@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:aireplytest;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  h2:
+    console:
+      enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  gemini:
+    api-key: ""
+    connect-timeout-ms: 1000
+    read-timeout-ms: 1000
+    max-retries: 1
+    retry-backoff-ms: 50
+    circuit-breaker-failure-threshold: 2
+    circuit-breaker-open-duration-ms: 5000
+  protections:
+    max-input-chars: 2000
+    rate-limit-per-minute: 20
+    default-confidence-threshold: 0.72
