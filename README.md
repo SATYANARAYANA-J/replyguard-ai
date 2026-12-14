@@ -233,7 +233,7 @@ MYSQL_USE_SSL=false
 **Satyanarayana J**
 
 - GitHub: [SATYANARAYANA-J](https://github.com/SATYANARAYANA-J)
-- Portfolio: [satyanarayana-j.lovable.app](https://satyanarayana-j.lovable.app/)
+- Portfolio: [satyanarayana-j.lovable.app]((https://portfolio-satya-ruddy.vercel.app/))
 - LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/j-satyanarayana)
 
 ## 15. License
